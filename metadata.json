@@ -1,0 +1,8 @@
+{
+  "name": "Longevità",
+  "description": "Sistema operacional premium para execução de rotas de renda extra, marketplaces, social commerce e criação de SaaS com IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
